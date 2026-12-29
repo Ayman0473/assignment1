@@ -1,0 +1,86 @@
+*{
+    box-sizing: border-box;
+    margin: 0%;
+    padding: 0%;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+html body{
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+    
+}
+#page1{
+    height: 100vh;
+    width: 100%;
+    
+    background-image: url(https://t4.ftcdn.net/jpg/03/64/97/27/360_F_364972746_19nRcqOENlNMkla7RewPpiPP9QUIt2Bk.jpg) ;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: right;
+    padding: 100px;
+    
+}
+#page1 .login{
+    border-radius: 30px;
+    background-color: rgb(188, 221, 221);
+    height: 700px;
+    width: 700px;
+    display: flex;
+    flex-direction: column;
+    justify-content: top;
+    align-items: center;
+    padding: 50px;
+}   
+#page1 .login .catimg{
+    height: 70px;
+    width: 70px;
+    background-image: url(https://thumbs.dreamstime.com/b/cat-logo-vector-editable-icon-sleek-versatile-design-featuring-stylized-illustration-perfect-branding-websites-362309296.jpg);
+    background-size: cover;
+    background-position: center;
+}
+#page1 .login .text1{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+}
+#page1 .login .text1 h1{
+    
+    font-size: 60px;
+    
+}
+#page1 .login .text1 p{
+    font-size: 25px;
+    font-weight: 100;
+    display: flex;
+}
+
+#page1 .login .form1{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    flex-direction: column;
+    
+}
+#page1 .login .form1 input{
+    height: 40px;
+    width: 600px;
+    margin: 20px;
+    border-radius: 30px;
+    
+}
+
+#page1 .login .form1 input::placeholder{
+    font-size: 30px;
+    
+    padding-left: 10px;
+    display: flex;
+}
+#page1 .login .form2{
+    display:flex;
+    align-items: right;
+    justify-content: right;
+}
