@@ -46,6 +46,7 @@ html body{
     justify-content: center;
     display: flex;
     flex-direction: column;
+    
 }
 #page1 .login .text1 h1{
     
